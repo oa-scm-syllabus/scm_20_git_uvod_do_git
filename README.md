@@ -38,3 +38,9 @@
 10. Zaškrtněte změněný soubor `aboutme.md`, napište zprávu commitu (např. *„Přidán soubor aboutme.md“*) a potvrďte tlačítkem **Commit and Push**.  
 11. Pokud zvolíte pouze **Commit**, je potřeba ještě provést **Git → Push**.  
 12. Ověřte na GitHubu, že se soubor `aboutme.md` objevil v repozitáři.  
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
